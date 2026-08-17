@@ -38,4 +38,4 @@ Building this RTOS involved solving several complex low-level system bugs:
    * *Solution:* Used hardware reset interception—holding the physical reset button and releasing it precisely upon IDE connection—to flash the chip before it enters deep sleep.
 
 ---
-*Built with passion for embedded systems and low-level software engineering.*
+hackmd : https://hackmd.io/@larry920623/B1dxFQyvze
