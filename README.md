@@ -21,8 +21,7 @@
 
 ## Demo: Inter-Process Communication (IPC)
 The following output demonstrates successful task synchronization using Semaphores and Mutexes. Task 1 enters a blocked state waiting for a signal, while Task 2 simulates workloads and sends signals to instantly wake Task 1.
-
-![Semaphore Task Synchronization](https://hackmd.io/_uploads/r1DRAnxwfl.png)
+<img width="1120" height="755" alt="image" src="https://github.com/user-attachments/assets/0943c61d-042f-4434-8e7c-71359d3bec7c" />
 
 ## Troubleshooting & Debugging Highlights
 
